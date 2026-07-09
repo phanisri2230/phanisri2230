@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Phani Sri Gandepalli
 
-<!--
-**phanisri2230/phanisri2230** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring AI/ML Engineer | CSE (AI & DS) Student
 
-Here are some ideas to get you started:
+### About Me
+- B.Tech CSE (AI & DS), KIET for Women
+- Graduation: 2027
+- India
+- Learning AI/ML, Deep Learning, LLMs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Python, Java, C, SQL, TensorFlow, NumPy, Pandas, Scikit-learn, Flask, Git, GitHub
+
+## Projects
+- AI-Powered Skin Disease Detection
+- Research Simplifier using LLM
+- Smart Agriculture Analytics
+
+## Certifications
+- IIIT Hyderabad ML
+- Zoho Low-Code Platform
+- Infosys Springboard Python
+
+## GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=phanisri2230&show_icons=true&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com?user=phanisri2230&theme=tokyonight)
+
+## Connect
+- Email: phanisrigandepalli2211@gmail.com
+- LinkedIn: https://www.linkedin.com/in/gandepalli-phani-sri/
+- GitHub: https://github.com/phanisri2230
